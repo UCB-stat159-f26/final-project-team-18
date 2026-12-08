@@ -1,0 +1,13 @@
+# Jupyter autosave backups
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Website build output
+_build/
+
+# Mac system files
+.DS_Store
