@@ -1,0 +1,16 @@
+name: proj03
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - statsmodels
+  - jupyterlab
+  - ipykernel
+  - nbconvert
+  - pytest
+  - mystmd
