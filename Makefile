@@ -1,6 +1,10 @@
 ENV_NAME = proj03
 
-.PHONY: env
+.PHONY: env test
+
+## test: run the shared function tests
+test:
+	conda run -n $(ENV_NAME) python -m pytest tests/
 
 env:
 	if conda env list | grep -q "^$(ENV_NAME) "; then \
