@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: "When Does Berkeley Police Activity Happen?"
+  toc:
+    - file: main.ipynb
+    - title: Analysis notebooks
+      children:
+        - file: 01_calls.ipynb
+        - file: 02_stops.ipynb
+        - file: 03_collisions.ipynb
+        - file: 04_arrests.ipynb
+    - file: contributions.ipynb
+site:
+  template: book-theme
