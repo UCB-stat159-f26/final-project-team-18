@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+# Register the environment as the "Python (proj03)" kernel so notebooks
+# saved with that kernel open on Binder without a "kernel not found" prompt
+python -m ipykernel install --user --name proj03 --display-name "Python (proj03)"
