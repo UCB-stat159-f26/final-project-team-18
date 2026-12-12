@@ -47,4 +47,18 @@ correctly, and edited the drafted text before committing.
 
 
 ------------------------------------------------------------
-Arjun Samant - 
+Arjun Samant (Member B)
+
+I used Claude (Anthropic) throughout my part of the project as a step-by-step guide, since I was new to git and to structuring a shared analysis repo.
+
+What Claude helped with:
+- Shared functions: Claude wrote the first version of src/timeutils.py (load_dataset, add_time_features, count_by_time, plot_time_heatmap) and the pytest tests, based on the function list in our team roadmap. I ran the tests in our proj03 environment and fixed a pandas deprecation warning that came up.
+- Git and setup: Claude walked me through cloning, building the environment, branching, personal access tokens, pull requests, and resolving a divergent-branch pull.
+- Stops analysis: Claude suggested how to combine the date/time columns and group multi-result stops into one outcome category, and wrote the plotting code. Claude also flagged that the monthly chart was biased because 2026 only covered January to May, and suggested limiting the analysis to 2024–2025.
+- Writing: Claude drafted the markdown explanations in 02_stops.ipynb, my section of main.ipynb, and my contributions/reflection paragraphs, based on the outputs I sent it.
+
+What I did:
+- Ran every cell and checked each output and chart before keeping it, and sent screenshots back to check the results.
+- Chose which dataset to use, confirmed it matched my teammate's copy, and removed the duplicate.
+- Decided how to coordinate edits to shared notebooks (main.ipynb, contributions.ipynb) with my team to avoid merge conflicts.
+- Reviewed and edited the drafted text, and managed all commits, pushes, and pull requests.
