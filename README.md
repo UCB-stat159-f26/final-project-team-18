@@ -8,6 +8,8 @@ Police work in Berkeley gets started in two very different ways. Sometimes a res
 
 Put simply: **does police activity follow when the public needs help, or when officers choose to act?**
 
+Access our website here: https://ucb-stat159-f26.github.io/final-project-team-18/
+
 ## What we looked at
 
 We used four datasets from the [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/) and broke each one down by hour of day, day of week, and month so we could compare them side by side.
