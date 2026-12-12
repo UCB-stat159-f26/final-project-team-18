@@ -13,12 +13,24 @@ the numbers in my written sections against my notebook output, made the final an
 decisions, and rewrote drafted text in my own words.
 
 ------------------------------------------------------------
-Timmy Ojeda (Member C) - 
+Timothy Ojeda-Silva - ChatGPT (OpenAI)
+
+Used for: brainstorming research questions; suggesting Python code for
+timestamp validation, stop deduplication, and plots in 03_collisions.ipynb;
+debugging missing variables exposed by make all; drafting the collision
+write-up, chart takeaways, and reflection; and troubleshooting Git, MyST,
+and GitHub Pages deployment.
+
+How I checked it: I ran the analysis in the project environment, checked
+that the collision timestamps matched after converting to Pacific time,
+and compared the numbers in my write-up with the notebook outputs. I
+previewed the notebook in MyST to check that the chart displayed with the
+code folded, and checked the GitHub Actions result after deployment.
 
 
 ------------------------------------------------------------
-Mete Ehliz (Member D) -
+Mete Ehliz -
 
 
 ------------------------------------------------------------
-Arjun Samant (Member B) - 
+Arjun Samant - 
