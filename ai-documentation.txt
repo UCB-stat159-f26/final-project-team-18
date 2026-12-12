@@ -1,0 +1,24 @@
+AI Tool Usage Documentation - STAT 159 Project 3, Team 18
+
+------------------------------------------------------------
+Addison Headley - Claude (Anthropic)
+
+Used for: planning the research question and team roadmap; step-by-step help with
+environment.yml, the Makefile (env, test, all), and Binder; suggested code and
+interpretation for 01_calls.ipynb; debugging git and notebook problems; reviewing
+teammates' pull requests; and first drafts of my main.ipynb sections and reflection.
+
+How I checked it: I ran all code myself and confirmed the results made sense, checked
+the numbers in my written sections against my notebook output, made the final analysis
+decisions, and rewrote drafted text in my own words.
+
+------------------------------------------------------------
+Timmy Ojeda (Member C) - 
+
+
+------------------------------------------------------------
+Mete Ehliz (Member D) -
+
+
+------------------------------------------------------------
+Arjun Samant (Member B) - 
