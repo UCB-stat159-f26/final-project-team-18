@@ -1,0 +1,67 @@
+LICENSE
+=======
+
+Copyright (c) 2026, STAT 159 Fall 2026, Team 18
+
+We want people to be able to reuse and build on this project, as long as
+they give us credit. Following the Reproducible Research Standard
+(Stodden, 2009), we license each part of the project a little differently:
+
+  - Our code is under the BSD 3-Clause License (full text below).
+  - Our writing and figures are under Creative Commons Attribution 4.0
+    (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+  - The data isn't ours. It comes from the Berkeley Police Department.
+
+In short: use whatever helps you, just credit us (and BPD for the data).
+
+
+Code: what counts and how it's licensed
+---------------------------------------
+Everything in src/ and tests/, the Makefile, and the code cells in our
+notebooks.
+
+BSD 3-Clause License
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+
+Writing and figures
+-------------------
+The README, the text in our notebooks, our website, and everything in
+figures/ are shared under CC BY 4.0. You can copy, share, and adapt them
+for any purpose, as long as you credit us and note any changes you made.
+
+
+Data
+----
+The raw files in data/raw/ are public data from the Berkeley Police
+Department's Transparency Hub:
+https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/
+
+We include them only so our analysis can be reproduced. Credit for the
+data belongs to BPD. The cleaned files in data/processed/ are our own
+work built on that data, and we share them under CC BY 4.0.
