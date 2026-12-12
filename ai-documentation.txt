@@ -29,7 +29,21 @@ code folded, and checked the GitHub Actions result after deployment.
 
 
 ------------------------------------------------------------
-Mete Ehliz -
+Mete Ehliz -  Claude (Anthropic)
+
+Used for: step-by-step help setting up my workflow (cloning the repo on the
+JupyterHub, building the environment, branches, resolving a merge conflict,
+and pushing with a personal access token). Brainstormed code for 04_arrests.ipynb, including converting arrest times from UTC to Pacific
+time and comparing hourly and weekday patterns with calls and stops. Helped with 
+first drafts of the README, LICENSE, my main.ipynb sections (arrests results, discussion, assumptions, limitations),
+and my reflection.
+
+How I checked it: I ran every cell myself and re-ran the notebook top to bottom. 
+Checked the arrests date range and row counts against the raw file,
+confirmed that the converted times shifted by eight hours as expected, made
+sure the numbers in my written sections matched the notebook output, read my
+teammates' sections to check the discussion described their findings
+correctly, and edited the drafted text before committing.
 
 
 ------------------------------------------------------------
